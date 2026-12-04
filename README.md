@@ -1,6 +1,6 @@
 # Hi, I'm Aman Garg 👋
 
-**Backend-focused software developer** with **3.5 years of experience** building reliable APIs and distributed systems. I work primarily with Node.js and the modern backend ecosystem, with a strong interest in scalable architecture, data, and cloud-native deployments.
+**Software developer** with **3.5 years of experience** building reliable APIs and distributed systems. I work primarily with Node.js and the modern backend ecosystem, with a strong interest in scalable architecture, data, and cloud-native deployments.
 
 ## About Me
 
